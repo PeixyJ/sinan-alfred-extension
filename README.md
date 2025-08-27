@@ -15,6 +15,13 @@
 - Alfred 4 或更高版本（需要 Powerpack）
 - Rust 工具链（用于编译）
 
+### Alfred 4 或更高版本
+
+![CleanShot 2025-08-27 at 13.44.56@2x.png](CleanShot%202025-08-27%20at%2013.44.56%402x.png)
+
+1. 在 Alfred输入 bm 空格后即可输入关键词进行搜索
+2. 直接使用热键 Command + b 直接进行搜索
+
 ### 使用示例
 
 ```bash
