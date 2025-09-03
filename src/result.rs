@@ -25,8 +25,6 @@ pub struct SinanResp {
 
 #[derive(Serialize, Deserialize, Debug)]
 pub struct Bookmark {
-    #[serde(rename = "star")]
-    pub star: bool,
 
     #[serde(rename = "namespaceId")]
     pub namespace_id: Option<String>,

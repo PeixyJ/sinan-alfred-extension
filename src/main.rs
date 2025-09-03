@@ -19,7 +19,7 @@ pub struct Args {
         long,
         short,
         value_name = "server",
-        default_value = "https://api.sinan.host"
+        default_value = "https://sinan.host"
     )]
     server: String,
 
